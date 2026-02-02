@@ -1,0 +1,16 @@
+[project]
+name = "book-to-llm"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "marker-pdf>=1.10.2",
+]
+
+[dependency-groups]
+dev = [
+    "ipython>=9.9.0",
+    "streamlit>=1.53.1",
+    "streamlit-ace>=0.1.1",
+]
